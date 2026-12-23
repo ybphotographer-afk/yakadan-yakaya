@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yakadan Yakaya</title>
+<meta name="description" content="An independent iPhone app for Istanbul public transport lines, stops and timetables.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f5f7fa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#07111f" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="../assets/icon-64.png">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap">
+<a class="brand" href="../en/"><img src="../assets/icon-180.png" width="36" height="36" alt=""><span>Yakadan Yakaya</span></a>
+<a class="lang" href="../" lang="tr" hreflang="tr">Türkçe</a>
+</header>
+<main id="main" class="home">
+<section class="hero">
+<svg class="crossing" viewBox="150 0 900 420" role="img" aria-label="A line joining two stations across the Bosphorus">
+<path class="water" d="M690-10C700 60 560 110 575 190 585 260 470 330 420 430H800C780 340 745 260 760 180 770 110 870 70 860-10Z"/>
+<path class="route" d="M210 150C420 160 760 280 985 282"/>
+<circle class="stop" cx="210" cy="150" r="30"/><circle class="stop" cx="985" cy="282" r="30"/>
+</svg>
+<div class="wrap"><h1>Yakadan Yakaya</h1>
+<p class="lead">Istanbul's bus, Metrobus, rail and ferry lines on one map. The app always says where a time comes from.</p>
+<p class="platform">For iPhone, iOS 17 and later</p></div>
+</section>
+<section class="wrap times">
+<h2>How times are labeled</h2>
+<p class="intro">Operators do not publish a time for every stop on a bus line. The app does not hide which times come from the timetable and which are calculated.</p>
+<div class="strip" aria-hidden="true"><i class="ring"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="ring"></i><i class="dot"></i><i class="dot"></i><i class="ring"></i></div>
+<dl>
+<div><dt class="scheduled">Scheduled</dt><dd>The time appears exactly like this in the operator's timetable.</dd></div>
+<div><dt class="estimated">Estimated</dt><dd>Calculated between two official times from the distance between stops.</dd></div>
+<div><dt class="stale">Outdated data</dt><dd>The timetable has expired. The time may have changed.</dd></div>
+</dl>
+</section>
+<section class="wrap cols">
+<div><h2>In the app</h2><ul>
+<li>A map of lines and stops</li>
+<li>Timetables that open without a connection</li>
+<li>Directions by public transport</li>
+<li>Favorite lines and stops, home and work</li>
+<li>Service notices from Metro Istanbul</li>
+</ul></div>
+<div><h2>Not in the app</h2><ul>
+<li>Uninterrupted live bus positions. The app asks the IETT open data service for them; when it does not answer, no buses are shown on the map.</li>
+<li>Ferry and Marmaray times. The app opens the official page.</li>
+<li>Accounts, ads and usage analytics.</li>
+</ul></div>
+</section>
+</main>
+<footer class="wrap">
+<nav aria-label="Footer"><ul><li><a href="../en/privacy/">Privacy</a></li><li><a href="../en/terms/">Terms</a></li><li><a href="../en/support/">Support</a></li><li><a href="../en/data-sources/">Data sources</a></li></ul></nav>
+<p>This app is developed independently. It is not an official app of the Istanbul Metropolitan Municipality or of the transport operators.</p>
+</footer>
+</body>
+</html>

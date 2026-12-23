@@ -1,0 +1,14 @@
+{
+ "schema": 1,
+ "version": 20261224,
+ "transit": {
+  "name": "transit-20261224.sqlite",
+  "sha256": "0d79f566603390422d4cb8edbe424d1f208c12f0a5c883676dbe0bb15cab6a3f",
+  "bytes": 5435392
+ },
+ "shapes": {
+  "name": "osm_shapes-20261224.sqlite",
+  "sha256": "e37aee08429ddffb4f6c6531fe20b474b4149f20e8ee4988ed12a7bd94fc85e6",
+  "bytes": 32768
+ }
+}
